@@ -36,9 +36,7 @@ jobs:
         run: poetry install --no-root
 
       - name: execute py script
-        run: |
-          cd src
-          poetry run python main.py
+        run: poetry run python main.py
 
       - uses: EndBug/add-and-commit@v9 # You can change this to use a specific version.
         with:
